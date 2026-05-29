@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WildZone - Expertos en Armas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <!-- IMPORTANTE: El logo de la empresa debe ser renombrado a "logo.png" y colocado en esta misma carpeta -->
+            <img src="logo.png" alt="WildZone Logo" class="logo" onerror="this.src='https://via.placeholder.com/150/1a1d24/4caf50?text=Wild+Zone'">
+            <h1>WILD ZONE</h1>
+            <p>Expertos en armas - Menjurjes Sa.</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="pistolas">Pistolas</button>
+            <button class="filter-btn" data-filter="subfusiles">Subfusiles</button>
+            <button class="filter-btn" data-filter="escopetas">Escopetas</button>
+            <button class="filter-btn" data-filter="fusiles">Fusiles</button>
+            <button class="filter-btn" data-filter="francotiradores">Francotiradores</button>
+            <button class="filter-btn" data-filter="pesadas">Armas Pesadas</button>
+        </div>
+
+        <div class="stock-grid" id="stock-grid">
+            <!-- Los items del stock se inyectarán aquí mediante JavaScript -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 WildZone. Todos los derechos reservados. Proyecto Menjurjes Sa.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
